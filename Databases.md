@@ -15,13 +15,13 @@ service-specific detail.
 ## Run It
 
 ```bash
-azurefox databases --output table
+ho-azure databases --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox databases --output json
+ho-azure databases --output json
 ```
 
 ## Example Table Output

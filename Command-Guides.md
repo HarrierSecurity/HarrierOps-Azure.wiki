@@ -1,6 +1,6 @@
 # Command Guides
 
-These pages turn AzureFox command intent into operator-facing guidance.
+These pages turn HarrierOps Azure command intent into operator-facing guidance.
 
 They are written to answer four practical questions quickly:
 
@@ -155,57 +155,57 @@ Then pivot based on what you learn:
 For a fast identity pass:
 
 ```bash
-azurefox inventory --output table
-azurefox whoami --output table
-azurefox principals --output table
-azurefox permissions --output table
-azurefox privesc --output table
+ho-azure inventory --output table
+ho-azure whoami --output table
+ho-azure principals --output table
+ho-azure permissions --output table
+ho-azure privesc --output table
 ```
 
 For a quick secrets-oriented follow-up:
 
 ```bash
-azurefox keyvault --output table
-azurefox tokens-credentials --output table
+ho-azure keyvault --output table
+ho-azure tokens-credentials --output table
 ```
 
 For configuration and data-surface follow-up:
 
 ```bash
-azurefox arm-deployments --output table
-azurefox env-vars --output table
-azurefox storage --output table
+ho-azure arm-deployments --output table
+ho-azure env-vars --output table
+ho-azure storage --output table
 ```
 
 For resource and network follow-up:
 
 ```bash
-azurefox automation --output table
-AZUREFOX_DEVOPS_ORG=<org-name> azurefox devops --output table
-azurefox endpoints --output table
-azurefox application-gateway --output table
-azurefox network-effective --output table
+ho-azure automation --output table
+ho-azure --devops-organization <org-name> devops --output table
+ho-azure endpoints --output table
+ho-azure application-gateway --output table
+ho-azure network-effective --output table
 ```
 
 For compute follow-up:
 
 ```bash
-azurefox workloads --output table
-azurefox app-services --output table
-azurefox functions --output table
-azurefox container-apps --output table
-azurefox container-instances --output table
-azurefox aks --output table
-azurefox vms --output table
+ho-azure workloads --output table
+ho-azure app-services --output table
+ho-azure functions --output table
+ho-azure container-apps --output table
+ho-azure container-instances --output table
+ho-azure aks --output table
+ho-azure vms --output table
 ```
 
 For orchestration follow-up:
 
 ```bash
-azurefox chains credential-path --output table
-azurefox chains deployment-path --output table
-azurefox chains escalation-path --output table
-azurefox chains compute-control --output table
+ho-azure chains credential-path --output table
+ho-azure chains deployment-path --output table
+ho-azure chains escalation-path --output table
+ho-azure chains compute-control --output table
 ```
 
 That gives you wider artifact packages, but the command guides below are still the best place to

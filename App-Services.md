@@ -15,13 +15,13 @@ detail.
 ## Run It
 
 ```bash
-azurefox app-services --output table
+ho-azure app-services --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox app-services --output json
+ho-azure app-services --output json
 ```
 
 ## Example Table Output

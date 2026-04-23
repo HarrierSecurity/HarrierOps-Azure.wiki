@@ -1,6 +1,6 @@
 # `privesc`
 
-`privesc` is the escalation-path command for AzureFox.
+`privesc` is the escalation-path command for HarrierOps Azure.
 
 Use it when the question is no longer "who has access?" but "which visible path could turn this
 foothold into more control?"
@@ -14,20 +14,20 @@ foothold into more control?"
 ## Run It
 
 ```bash
-azurefox privesc --output table
+ho-azure privesc --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox privesc --output json
+ho-azure privesc --output json
 ```
 
 ## Example Table Output
 
 | severity | principal | path | asset | current |
 | --- | --- | --- | --- | --- |
-| `high` | `azurefox-lab-sp` | `direct-role-abuse` | `-` | `yes` |
+| `high` | `ho-azure-lab-sp` | `direct-role-abuse` | `-` | `yes` |
 | `high` | `ua-app` | `public-identity-pivot` | `vm-web-01` | `no` |
 
 ## When To Use It

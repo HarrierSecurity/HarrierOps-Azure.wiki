@@ -14,13 +14,13 @@ tenant controls make later identity findings more dangerous than they first appe
 ## Run It
 
 ```bash
-azurefox auth-policies --output table
+ho-azure auth-policies --output table
 ```
 
 For a saved artifact:
 
 ```bash
-azurefox auth-policies --output json
+ho-azure auth-policies --output json
 ```
 
 ## Example Table Output

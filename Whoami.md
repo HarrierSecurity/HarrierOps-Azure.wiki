@@ -1,13 +1,13 @@
 # `whoami`
 
-`whoami` is the first command to run in any AzureFox session.
+`whoami` is the first command to run in any HarrierOps Azure session.
 
-It confirms which identity, tenant, subscription, and credential context AzureFox is actually
+It confirms which identity, tenant, subscription, and credential context HarrierOps Azure is actually
 using before you trust any later output.
 
 ## What This Command Answers
 
-- Which principal is AzureFox using right now?
+- Which principal is HarrierOps Azure using right now?
 - Which tenant and subscription am I operating in?
 - Does the current session scope look broader or narrower than expected?
 - Does anything about the credential source or active context look surprising?
@@ -15,20 +15,20 @@ using before you trust any later output.
 ## Run It
 
 ```bash
-azurefox whoami --output table
+ho-azure whoami --output table
 ```
 
 If you want a saved structured artifact for later review:
 
 ```bash
-azurefox whoami --output json
+ho-azure whoami --output json
 ```
 
 ## Example Table Output
 
 | subscription | principal | type | token | scope |
 | --- | --- | --- | --- | --- |
-| `azurefox-lab-sub` | `azurefox-lab-sp` | `ServicePrincipal` | `fixture` | `azurefox-lab-sub` |
+| `ho-azure-lab-sub` | `ho-azure-lab-sp` | `ServicePrincipal` | `fixture` | `ho-azure-lab-sub` |
 
 ## When To Use It
 
@@ -44,7 +44,7 @@ azurefox whoami --output json
 - active tenant and subscription
 - token source or session context
 - scope cues that show how broad the current session is
-- mismatches between the context you expected and the context AzureFox is actually using
+- mismatches between the context you expected and the context HarrierOps Azure is actually using
 
 ## Why It Matters
 
@@ -58,7 +58,7 @@ fast truth check so you do not build the rest of the investigation on the wrong 
 
 - the current principal, tenant, and subscription
 - how broad the active scope appears to be
-- the token source or session context when AzureFox can read it
+- the token source or session context when HarrierOps Azure can read it
 - any mismatch between expected and active context
 
 ## If You See..., Go Next To...

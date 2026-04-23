@@ -1,6 +1,6 @@
 # `chains deployment-path`
 
-`chains deployment-path` is the AzureFox family for source-side Azure change paths.
+`chains deployment-path` is the HarrierOps Azure family for source-side Azure change paths.
 
 Use it when the real question is not "which pipeline exists?" but "which deployment or automation
 path already looks capable of changing Azure, and what proof is still missing?"
@@ -15,13 +15,13 @@ path already looks capable of changing Azure, and what proof is still missing?"
 ## Run It
 
 ```bash
-azurefox chains deployment-path --output table
+ho-azure chains deployment-path --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox chains deployment-path --output json
+ho-azure chains deployment-path --output json
 ```
 
 ## Example Table Output
@@ -31,8 +31,8 @@ inventory:
 
 | priority | urgency | source | actionability | insertion point | likely azure impact | what's missing | next review |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `high` | `pivot-now` | `deploy-appservice-prod` | `currently actionable` | Current credentials can already poison that trusted input through repo-content. | Could redeploy Azure workloads through the named Azure service connection and reintroduce Azure-facing change. | AzureFox does not prove successful execution from this row alone. | Check Devops for the trusted input path, then App-Services for the named deployment target. |
-| `medium` | `review-soon` | `deploy-artifact-app-prod` | `conditionally actionable` | This path trusts an upstream pipeline artifact, but upstream producer control is still unproven. | If that trusted input becomes attacker-controlled, it could redeploy Azure workloads and consume secret-backed deployment material. | AzureFox has not yet proven producer-definition control, producer run-path control, or poisonable producer-side inputs. | Check Devops for the producer path, then Arm-Deployments or the named workload family for the likely target. |
+| `high` | `pivot-now` | `deploy-appservice-prod` | `currently actionable` | Current credentials can already poison that trusted input through repo-content. | Could redeploy Azure workloads through the named Azure service connection and reintroduce Azure-facing change. | HarrierOps Azure does not prove successful execution from this row alone. | Check Devops for the trusted input path, then App-Services for the named deployment target. |
+| `medium` | `review-soon` | `deploy-artifact-app-prod` | `conditionally actionable` | This path trusts an upstream pipeline artifact, but upstream producer control is still unproven. | If that trusted input becomes attacker-controlled, it could redeploy Azure workloads and consume secret-backed deployment material. | HarrierOps Azure has not yet proven producer-definition control, producer run-path control, or poisonable producer-side inputs. | Check Devops for the producer path, then Arm-Deployments or the named workload family for the likely target. |
 
 The point of the family is that the row tells you why the source matters first, what it could
 change in Azure second, and what exact proof is still missing before you over-trust it.
@@ -110,10 +110,10 @@ The main `actionability` field should stay short and comparative:
 ## Why This Family Comes First
 
 The chaining notes keep `deployment-path` in the first live set because Azure change through CI/CD
-and automation is one of the most practical cloud attack-path categories AzureFox can already
+and automation is one of the most practical cloud attack-path categories HarrierOps Azure can already
 describe honestly.
 
-It also fits the tool well because AzureFox already surfaces the right evidence families:
+It also fits the tool well because HarrierOps Azure already surfaces the right evidence families:
 pipelines, automation accounts, service connections, trusted inputs, deployment history, and the
 compute targets those paths are likely to affect next.
 
@@ -130,7 +130,7 @@ compute targets those paths are likely to affect next.
 
 Loot for this family keeps `priority=high` rows when present because `chains deployment-path`
 ships a defended row-level `priority` field in JSON. For example,
-`azurefox chains deployment-path --output json` can use semantic-high-band loot selection rather
+`ho-azure chains deployment-path --output json` can use semantic-high-band loot selection rather
 than a plain top-ranked cutoff.
 
 ## Boundary

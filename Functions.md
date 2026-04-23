@@ -16,13 +16,13 @@ code, or trigger detail.
 ## Run It
 
 ```bash
-azurefox functions --output table
+ho-azure functions --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox functions --output json
+ho-azure functions --output json
 ```
 
 ## Example Table Output

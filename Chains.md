@@ -8,7 +8,7 @@ shipped commands fit together.
 
 ## What This Command Gives You
 
-- a grouped attack-path view built from already-exported AzureFox evidence
+- a grouped attack-path view built from already-exported HarrierOps Azure evidence
 - faster answers when the real story lives across several commands
 - one readable path row instead of scattered clues across multiple exports
 - the likely target, current confidence boundary, and next review step in one place
@@ -18,22 +18,22 @@ shipped commands fit together.
 Start with the family overview:
 
 ```bash
-azurefox chains --output table
+ho-azure chains --output table
 ```
 
 Then run one live family directly:
 
 ```bash
-azurefox chains credential-path --output table
-azurefox chains deployment-path --output table
-azurefox chains escalation-path --output table
-azurefox chains compute-control --output table
+ho-azure chains credential-path --output table
+ho-azure chains deployment-path --output table
+ho-azure chains escalation-path --output table
+ho-azure chains compute-control --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox chains deployment-path --output json
+ho-azure chains deployment-path --output json
 ```
 
 ## Family Overview
@@ -52,7 +52,7 @@ use now, then each family turns several flat commands into one shorter, operator
 
 ## When To Use It
 
-- when several commands already hint at one path and you want AzureFox to assemble the first honest
+- when several commands already hint at one path and you want HarrierOps Azure to assemble the first honest
   review set for you
 - when the path question is more important than any one flat command output
 - when you need the next target story, confidence boundary, and follow-up step now
@@ -71,7 +71,7 @@ use now, then each family turns several flat commands into one shorter, operator
 
 ## Loot Behavior
 
-The base `azurefox chains` overview still uses ranked-cutoff loot behavior. It is a family index
+The base `ho-azure chains` overview still uses ranked-cutoff loot behavior. It is a family index
 surface, not a semantic-priority surface, even though live family runs can use semantic-high-band
 loot when their JSON rows ship a defended `priority` contract.
 
@@ -79,7 +79,7 @@ loot when their JSON rows ship a defended `priority` contract.
 
 Many real Azure attack paths are not hidden inside one table.
 
-`chains` turns scattered evidence into a next-step review set without pretending AzureFox proved
+`chains` turns scattered evidence into a next-step review set without pretending HarrierOps Azure proved
 more than it really did. Its value is not replacing the underlying commands. Its value is helping
 you move from a visible clue to the right next target faster.
 
@@ -96,11 +96,11 @@ front of the operator quickly and make the next move obvious.
 The command-chaining notes behind this page treat `chains` as a curated orchestration layer, not a
 replacement for subcommands.
 
-That model fits AzureFox well because:
+That model fits HarrierOps Azure well because:
 
 - chain families are grounded in recognizable cloud problems such as credential abuse, deployment
   abuse, escalation, and identity-backed compute pivots
-- AzureFox already has the evidence surfaces needed to tell a shorter, more honest next-step story
+- HarrierOps Azure already has the evidence surfaces needed to tell a shorter, more honest next-step story
 - the grouped result saves manual stitching without hiding where current visibility stops
 - the output feels like an operator-facing path surface instead of a theoretical note spread across
   several separate tables

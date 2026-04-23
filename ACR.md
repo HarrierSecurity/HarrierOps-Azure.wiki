@@ -16,13 +16,13 @@ downstream automation first.
 ## Run It
 
 ```bash
-azurefox acr --output table
+ho-azure acr --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox acr --output json
+ho-azure acr --output json
 ```
 
 ## Example Table Output

@@ -1,6 +1,6 @@
 # `arm-deployments`
 
-`arm-deployments` is the infrastructure-change-history command for AzureFox.
+`arm-deployments` is the infrastructure-change-history command for HarrierOps Azure.
 
 Use it when you need to understand how the current environment was created or modified, not just
 what resources exist right now.
@@ -14,13 +14,13 @@ what resources exist right now.
 ## Run It
 
 ```bash
-azurefox arm-deployments --output table
+ho-azure arm-deployments --output table
 ```
 
 For a saved structured artifact:
 
 ```bash
-azurefox arm-deployments --output json
+ho-azure arm-deployments --output json
 ```
 
 ## Example Table Output

@@ -1,6 +1,6 @@
 # `tokens-credentials`
 
-`tokens-credentials` is the credential-path triage command for AzureFox.
+`tokens-credentials` is the credential-path triage command for HarrierOps Azure.
 
 Use it when you want to know which workloads are most likely to expose credential-bearing metadata,
 mint tokens, or lead to the most useful secret follow-up first.
@@ -14,13 +14,13 @@ mint tokens, or lead to the most useful secret follow-up first.
 ## Run It
 
 ```bash
-azurefox tokens-credentials --output table
+ho-azure tokens-credentials --output table
 ```
 
 For a saved structured artifact:
 
 ```bash
-azurefox tokens-credentials --output json
+ho-azure tokens-credentials --output json
 ```
 
 ## Example Table Output

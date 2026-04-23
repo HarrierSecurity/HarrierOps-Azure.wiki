@@ -1,6 +1,6 @@
 # `chains compute-control`
 
-`chains compute-control` is the AzureFox family for direct compute-to-identity control pivots.
+`chains compute-control` is the HarrierOps Azure family for direct compute-to-identity control pivots.
 
 Use it when the important question is not just "which workload has an identity?" but "which
 token-capable compute foothold can already act as that identity and immediately widen Azure
@@ -18,22 +18,22 @@ control?"
 ## Run It
 
 ```bash
-azurefox chains compute-control --output table
+ho-azure chains compute-control --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox chains compute-control --output json
+ho-azure chains compute-control --output json
 ```
 
 ## Example Table Output
 
 | priority | urgency | compute | path type | insertion point | visible azure control | confidence boundary | next review | note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `high` | `pivot-now` | `vm-web-01` | `direct token opportunity` | `public IMDS token path` | `Owner across subscription-wide scope` | AzureFox can name the token-capable compute foothold, the attached identity, and the stronger Azure control behind it from current scope. | Check `vms` for the host foothold, then `permissions` for exact scope on the attached identity. | `VM 'vm-web-01' can request tokens as ua-app; that identity already maps to Owner across subscription-wide scope.` |
+| `high` | `pivot-now` | `vm-web-01` | `direct token opportunity` | `public IMDS token path` | `Owner across subscription-wide scope` | HarrierOps Azure can name the token-capable compute foothold, the attached identity, and the stronger Azure control behind it from current scope. | Check `vms` for the host foothold, then `permissions` for exact scope on the attached identity. | `VM 'vm-web-01' can request tokens as ua-app; that identity already maps to Owner across subscription-wide scope.` |
 
-That row is intentionally narrow. The family is only meant to ship when AzureFox can already show
+That row is intentionally narrow. The family is only meant to ship when HarrierOps Azure can already show
 the compute-side token path, the attached identity, and the stronger Azure consequence behind it.
 
 ## When To Use It
@@ -52,7 +52,7 @@ the compute-side token path, the attached identity, and the stronger Azure conse
 - `insertion point`, because that is the exact compute-side token path the operator should inspect
   next
 - `visible azure control`, because that is the consequence that changes urgency
-- `confidence boundary`, because the row should say clearly whether AzureFox can already name the
+- `confidence boundary`, because the row should say clearly whether HarrierOps Azure can already name the
   foothold, attached identity, and stronger control
 - `next review`, because the family exists to shorten the pivot into the validating flat commands
 - the top rows first, because public or immediately reachable compute footholds should outrank
@@ -68,7 +68,7 @@ cleanly enough to defend the join, and whether the resulting Azure control is st
 change what the operator does next.
 
 `chains compute-control` matters because it shortens that decision. It surfaces only the rows where
-AzureFox can already defend the compute foothold, the token path, the attached identity, and the
+HarrierOps Azure can already defend the compute foothold, the token path, the attached identity, and the
 stronger Azure control in one place.
 
 ## What Should Stand Out First
@@ -96,7 +96,7 @@ not yet a strong `compute-control` row.
 
 ## What `server-side execution` Means Here
 
-When this family says a row still depends on `server-side execution`, AzureFox is saying something
+When this family says a row still depends on `server-side execution`, HarrierOps Azure is saying something
 very specific in plain terms:
 
 - the app is publicly reachable
@@ -114,7 +114,7 @@ It does not mean:
 
 - simply visiting the public URL
 - having a browser-side issue only
-- AzureFox proving exploitation happened
+- HarrierOps Azure proving exploitation happened
 
 That distinction matters because `compute-control` is a recon and path-prioritization family. It
 can show that a publicly reachable workload plus managed identity would be a meaningful pivot if
@@ -126,9 +126,9 @@ operator or attacker already has that execution path.
 This family should stay strict about what makes a row worthy of grouped compute space:
 
 - the compute foothold must already expose a token-capable path such as IMDS-backed token request
-- AzureFox must be able to name the attached identity cleanly enough to defend the join
+- HarrierOps Azure must be able to name the attached identity cleanly enough to defend the join
 - the attached identity must already map to visible stronger Azure control
-- mixed-identity or broader trust-expansion stories should stay out until AzureFox can explain the
+- mixed-identity or broader trust-expansion stories should stay out until HarrierOps Azure can explain the
   exact transform honestly
 
 The v1 rule is simple: no defended token path, no `compute-control` row.
@@ -162,7 +162,7 @@ not just a top-ranked cutoff.
 
 ## Boundary
 
-`chains compute-control` can claim a direct token opportunity only when AzureFox can show the
+`chains compute-control` can claim a direct token opportunity only when HarrierOps Azure can show the
 compute-side token path, the attached identity, and the stronger Azure control behind that
 identity.
 

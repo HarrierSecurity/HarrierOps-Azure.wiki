@@ -14,13 +14,13 @@ that identity in practice?"
 ## Run It
 
 ```bash
-azurefox managed-identities --output table
+ho-azure managed-identities --output table
 ```
 
 For structured review:
 
 ```bash
-azurefox managed-identities --output json
+ho-azure managed-identities --output json
 ```
 
 ## Example Table Output

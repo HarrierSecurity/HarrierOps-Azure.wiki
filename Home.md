@@ -47,7 +47,7 @@ compute, and orchestration as the environment dictates.
 Build the local binary:
 
 ```bash
-go build -o ho-azure ./cmd/azurefox
+go build -o ho-azure ./cmd/ho-azure
 ```
 
 Run a quick identity sanity check:
@@ -120,7 +120,7 @@ If you want the short version of platform differences before going deeper, start
 - [Axios - Post Exposure Azure Triage](Axios-Post-Exposure-Azure-Triage): a practical order for
   moving from scope confirmation into secrets, privilege, trust, and reachable workloads after a
   suspected exposure event
-- [From EvilTokens to AzureFox: Why Token Theft Can Become Azure Control](From-EvilTokens-to-AzureFox-Why-Token-Theft-Can-Become-Azure-Control):
+- [From EvilTokens to HarrierOps Azure: Why Token Theft Can Become Azure Control](From-EvilTokens-to-HarrierOps-Azure-Why-Token-Theft-Can-Become-Azure-Control):
   why EvilTokens-style token theft should be treated as an immediate Azure blast-radius question,
   and how HarrierOps Azure helps map the reachable identity, privilege, trust, and follow-on
   credential path from a live authenticated session

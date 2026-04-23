@@ -1,6 +1,6 @@
 # Axios - Post Exposure Azure Triage
 
-AzureFox is most useful in the part of incident response that matters most after initial exposure:
+HarrierOps Azure is most useful in the part of incident response that matters most after initial exposure:
 helping defenders quickly understand where Azure risk actually lives.
 
 That is the idea behind this workflow, and it is the same operator problem highlighted in the live
@@ -22,7 +22,7 @@ Use this workflow when you need to answer questions like:
 - how far could exposed access go?
 - which reachable or identity-bearing workloads deserve follow-up first?
 
-In a situation like the `axios` package compromise, this is the layer where AzureFox helps teams
+In a situation like the `axios` package compromise, this is the layer where HarrierOps Azure helps teams
 turn uncertainty into actionable context. It brings Azure identity, RBAC, managed identities, app
 settings, token and credential surfaces, workload exposure, deployment artifacts, and Azure DevOps
 signals into one operator-first view instead of forcing defenders to pivot across multiple consoles
@@ -33,24 +33,24 @@ and scattered datasets.
 Start by writing everything into one directory so the output stays together:
 
 ```bash
-azurefox --outdir ./azurefox-ir whoami --output table
-azurefox --outdir ./azurefox-ir inventory --output table
-azurefox --outdir ./azurefox-ir permissions --output table
-azurefox --outdir ./azurefox-ir privesc --output table
-azurefox --outdir ./azurefox-ir env-vars --output table
-azurefox --outdir ./azurefox-ir tokens-credentials --output table
-azurefox --outdir ./azurefox-ir workloads --output table
-azurefox --outdir ./azurefox-ir endpoints --output table
-azurefox --outdir ./azurefox-ir chains credential-path --output table
-azurefox --outdir ./azurefox-ir chains deployment-path --output table
-azurefox --outdir ./azurefox-ir chains escalation-path --output table
-azurefox --outdir ./azurefox-ir chains compute-control --output table
+ho-azure --outdir ./ho-azure-ir whoami --output table
+ho-azure --outdir ./ho-azure-ir inventory --output table
+ho-azure --outdir ./ho-azure-ir permissions --output table
+ho-azure --outdir ./ho-azure-ir privesc --output table
+ho-azure --outdir ./ho-azure-ir env-vars --output table
+ho-azure --outdir ./ho-azure-ir tokens-credentials --output table
+ho-azure --outdir ./ho-azure-ir workloads --output table
+ho-azure --outdir ./ho-azure-ir endpoints --output table
+ho-azure --outdir ./ho-azure-ir chains credential-path --output table
+ho-azure --outdir ./ho-azure-ir chains deployment-path --output table
+ho-azure --outdir ./ho-azure-ir chains escalation-path --output table
+ho-azure --outdir ./ho-azure-ir chains compute-control --output table
 ```
 
 If Azure DevOps is in scope, add a resource pass for it with an explicit organization target:
 
 ```bash
-AZUREFOX_DEVOPS_ORG=<org-name> azurefox --outdir ./azurefox-ir devops --output table
+ho-azure --devops-organization <org-name> --outdir ./ho-azure-ir devops --output table
 ```
 
 ## Work The Triage In This Order
@@ -131,7 +131,7 @@ Once scope, credentials, and privilege paths are clearer, move into:
 - [VMSS](VMSS)
 - [AKS](AKS)
 
-This is where AzureFox helps you answer:
+This is where HarrierOps Azure helps you answer:
 
 - which reachable workloads deserve follow-up first
 - which exposed assets also carry Azure identity or operational consequence
@@ -158,7 +158,7 @@ These pages help when the blast radius depends more on execution hubs, supply pa
 boundaries, public-versus-private trust posture, or central data platforms than on one workload
 alone.
 
-## Why AzureFox Matters After The `axios` Package Compromise
+## Why HarrierOps Azure Matters After The `axios` Package Compromise
 
 Public reporting on March 31, 2026 described a compromise of the widely used `axios` npm package
 after a maintainer account was hijacked and malicious versions were published briefly to npm. The

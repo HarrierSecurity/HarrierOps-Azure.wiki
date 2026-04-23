@@ -15,13 +15,13 @@ belong to?"
 ## Run It
 
 ```bash
-azurefox endpoints --output table
+ho-azure endpoints --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox endpoints --output json
+ho-azure endpoints --output json
 ```
 
 ## Example Table Output

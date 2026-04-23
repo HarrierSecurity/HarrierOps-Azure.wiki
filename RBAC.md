@@ -15,13 +15,13 @@ skipping straight to summary conclusions.
 ## Run It
 
 ```bash
-azurefox rbac --output table
+ho-azure rbac --output table
 ```
 
 For deeper review or correlation:
 
 ```bash
-azurefox rbac --output json
+ho-azure rbac --output json
 ```
 
 ## Example Table Output

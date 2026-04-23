@@ -14,13 +14,13 @@ whether to pursue ingress, port, or workload-specific follow-up.
 ## Run It
 
 ```bash
-azurefox nics --output table
+ho-azure nics --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox nics --output json
+ho-azure nics --output json
 ```
 
 ## Example Table Output

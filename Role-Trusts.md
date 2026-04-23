@@ -14,13 +14,13 @@ an access path.
 ## Run It
 
 ```bash
-azurefox role-trusts --output table
+ho-azure role-trusts --output table
 ```
 
 For deeper correlation:
 
 ```bash
-azurefox role-trusts --output json
+ho-azure role-trusts --output json
 ```
 
 ## Example Table Output

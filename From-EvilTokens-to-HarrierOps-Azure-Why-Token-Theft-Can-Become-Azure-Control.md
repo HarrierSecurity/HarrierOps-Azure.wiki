@@ -1,4 +1,4 @@
-# From EvilTokens to AzureFox: Why Token Theft Can Become Azure Control
+# From EvilTokens to HarrierOps Azure: Why Token Theft Can Become Azure Control
 
 ## Executive Summary
 
@@ -8,18 +8,18 @@ Azure.
 
 That is the part Azure defenders should not underplay.
 
-AzureFox is not a defender-first tool. It is an attack-path-oriented Azure reconnaissance tool
+HarrierOps Azure is not a defender-first tool. It is an attack-path-oriented Azure reconnaissance tool
 built around the same practical question an attacker asks after gaining authenticated access: what
 can this identity reach, control, or pivot into next?
 
 That is exactly why it matters to defenders.
 
-The Sekoia research documents the tradecraft. AzureFox helps turn the Azure-side implications of
+The Sekoia research documents the tradecraft. HarrierOps Azure helps turn the Azure-side implications of
 that tradecraft into something concrete: identity scope, privilege, trust, cross-tenant reach, and
 follow-on credential paths. If valid Azure authentication exists on a compromised machine,
 defenders should assume the reachable cloud path matters immediately.
 
-## Why EvilTokens Matters In Azure And Why AzureFox Helps
+## Why EvilTokens Matters In Azure And Why HarrierOps Azure Helps
 
 The EvilTokens reporting is important because it shows that "token theft" is not a narrow outcome.
 
@@ -30,12 +30,12 @@ material.
 
 That is already more than account access. It is authenticated operational access.
 
-AzureFox matters here because it helps answer the next question quickly:
+HarrierOps Azure matters here because it helps answer the next question quickly:
 
 What does that authenticated Azure-capable identity actually open up?
 
-Sekoia documents the TTPs. AzureFox helps turn those TTPs into Azure-side implementation and
-investigation paths. The research explains what an attacker is doing. AzureFox helps show what that
+Sekoia documents the TTPs. HarrierOps Azure helps turn those TTPs into Azure-side implementation and
+investigation paths. The research explains what an attacker is doing. HarrierOps Azure helps show what that
 attacker can likely reach next from the live authenticated context already present on a
 workstation.
 
@@ -78,11 +78,11 @@ A valid Microsoft token can be the start of:
 In other words, token theft is often only the opening move. The real issue is what the
 authenticated identity can do next.
 
-AzureFox is useful in this moment because it brings that next-step picture to the top quickly. It
+HarrierOps Azure is useful in this moment because it brings that next-step picture to the top quickly. It
 does not invent the risk. It makes the reachable Azure path easier to see and much faster to act
 on.
 
-## How EvilTokens TTPs Map To AzureFox
+## How EvilTokens TTPs Map To HarrierOps Azure
 
 ## `whoami`
 
@@ -152,7 +152,7 @@ Common next objectives include:
 
 The attacker wants stronger Azure roles or broader control than the initial identity already has.
 
-Relevant AzureFox commands:
+Relevant HarrierOps Azure commands:
 `permissions`, `privesc`, `rbac`
 
 ### Trust Abuse
@@ -160,7 +160,7 @@ Relevant AzureFox commands:
 The attacker wants to use app ownership, federation, delegated trust, or indirect control to reach
 something stronger.
 
-Relevant AzureFox commands:
+Relevant HarrierOps Azure commands:
 `role-trusts`, `auth-policies`
 
 ### App And Service Principal Abuse
@@ -168,7 +168,7 @@ Relevant AzureFox commands:
 The attacker wants to move from user access into application-backed control, persistence, or
 workload identity paths.
 
-Relevant AzureFox commands:
+Relevant HarrierOps Azure commands:
 `principals`, `managed-identities`, `role-trusts`, `permissions`
 
 ### Cross-Tenant Pivoting
@@ -176,19 +176,19 @@ Relevant AzureFox commands:
 The attacker wants to determine whether the current foothold reaches another tenant or delegated
 management path.
 
-Relevant AzureFox commands:
+Relevant HarrierOps Azure commands:
 `cross-tenant`, `lighthouse`
 
 ### Discovery Of Additional Auth Material Or Secrets
 
 The attacker wants to find the next token, the next secret, or the next workload identity path.
 
-Relevant AzureFox commands:
+Relevant HarrierOps Azure commands:
 `tokens-credentials`, `env-vars`, `keyvault`, `managed-identities`
 
 ## Practical Defender Takeaway
 
-AzureFox is not a defender-first incident response product.
+HarrierOps Azure is not a defender-first incident response product.
 
 It is useful here for the opposite reason: it reflects the kind of Azure path analysis an attacker
 would already want to perform after gaining authenticated access.
@@ -213,16 +213,16 @@ faster than you.
 ## Suggested First Commands
 
 ```bash
-azurefox whoami
-azurefox permissions
-azurefox auth-policies
-azurefox role-trusts
-azurefox cross-tenant
-azurefox tokens-credentials
+ho-azure whoami
+ho-azure permissions
+ho-azure auth-policies
+ho-azure role-trusts
+ho-azure cross-tenant
+ho-azure tokens-credentials
 ```
 
 ## Sources
 
 - [Sekoia: New widespread EvilTokens kit: device code phishing as-a-service - Part 1](https://blog.sekoia.io/new-widespread-eviltokens-kit-device-code-phishing-as-a-service-part-1/)
 - [Sekoia: EvilTokens: an AI-augmented phishing-as-a-service for automating BEC fraud - Part 2](https://blog.sekoia.io/eviltokens-an-ai-augmented-phishing-as-a-service-for-automating-bec-fraud-part-2/)
-- [AzureFox GitHub Repository](https://github.com/TacoRocket/AzureFox)
+- [HarrierOps Azure GitHub Repository](https://github.com/HarrierSecurity/HarrierOps-Azure)

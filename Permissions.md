@@ -14,20 +14,20 @@ the most operationally important RBAC access.
 ## Run It
 
 ```bash
-azurefox permissions --output table
+ho-azure permissions --output table
 ```
 
 For a saved artifact you can sort or correlate later:
 
 ```bash
-azurefox permissions --output json
+ho-azure permissions --output json
 ```
 
 ## Example Table Output
 
 | principal | type | high-impact roles | scopes | operator signal | next review |
 | --- | --- | --- | --- | --- | --- |
-| `azurefox-lab-sp` | `ServicePrincipal` | `Owner` | `1` | Direct control visible; current foothold. | Check `privesc` for the direct abuse or escalation path. |
+| `ho-azure-lab-sp` | `ServicePrincipal` | `Owner` | `1` | Direct control visible; current foothold. | Check `privesc` for the direct abuse or escalation path. |
 | `operator@lab.local` | `User` |  | `1` | Direct control not confirmed. | Check `rbac` for the exact assignment evidence. |
 
 ## When To Use It

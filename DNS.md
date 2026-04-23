@@ -15,13 +15,13 @@ dumps.
 ## Run It
 
 ```bash
-azurefox dns --output table
+ho-azure dns --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox dns --output json
+ho-azure dns --output json
 ```
 
 ## Example Table Output
@@ -63,7 +63,7 @@ namespaces that matter first without turning into a record dump.
 ## If You See..., Go Next To...
 
 - If you see a public zone backing an external-looking namespace, go next to [Endpoints](Endpoints)
-  because it helps connect that namespace to the assets AzureFox already sees exposing hostnames or
+  because it helps connect that namespace to the assets HarrierOps Azure already sees exposing hostnames or
   public IPs.
 - If you see a private zone with many VNet or private endpoint links, go next to
   [Resource-Trusts](Resource-Trusts) because it shows which private-service trust boundaries matter

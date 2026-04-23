@@ -1,6 +1,6 @@
 # `env-vars`
 
-`env-vars` is the workload-configuration-signal command for AzureFox.
+`env-vars` is the workload-configuration-signal command for HarrierOps Azure.
 
 Use it when you need to know which workloads expose configuration that looks secret-bearing,
 trust-changing, or useful for the next pivot.
@@ -14,13 +14,13 @@ trust-changing, or useful for the next pivot.
 ## Run It
 
 ```bash
-azurefox env-vars --output table
+ho-azure env-vars --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox env-vars --output json
+ho-azure env-vars --output json
 ```
 
 ## Example Table Output

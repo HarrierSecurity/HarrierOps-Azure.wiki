@@ -15,13 +15,13 @@ into the environment.
 ## Run It
 
 ```bash
-azurefox cross-tenant --output table
+ho-azure cross-tenant --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox cross-tenant --output json
+ho-azure cross-tenant --output json
 ```
 
 ## Example Table Output

@@ -15,13 +15,13 @@ ordinary standalone VMs.
 ## Run It
 
 ```bash
-azurefox vmss --output table
+ho-azure vmss --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox vmss --output json
+ho-azure vmss --output json
 ```
 
 ## Example Table Output
@@ -68,7 +68,7 @@ fleet paths directly.
   [Managed-Identities](Managed-Identities) because it shows whether that fleet is also an Azure
   token path.
 - If you need host-level context behind a scale set that looks important, go next to [VMs](VMs)
-  because it shows the compute assets AzureFox already surfaces around that workload family.
+  because it shows the compute assets HarrierOps Azure already surfaces around that workload family.
 
 ## What To Do Next
 

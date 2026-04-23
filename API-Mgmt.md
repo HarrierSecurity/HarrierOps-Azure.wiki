@@ -16,13 +16,13 @@ backend, or service-specific detail.
 ## Run It
 
 ```bash
-azurefox api-mgmt --output table
+ho-azure api-mgmt --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox api-mgmt --output json
+ho-azure api-mgmt --output json
 ```
 
 ## Example Table Output

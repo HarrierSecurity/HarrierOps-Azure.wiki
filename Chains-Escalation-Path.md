@@ -1,6 +1,6 @@
 # `chains escalation-path`
 
-`chains escalation-path` is the AzureFox family for defended current-foothold escalation stories.
+`chains escalation-path` is the HarrierOps Azure family for defended current-foothold escalation stories.
 
 Use it when you already have a foothold and the next question is "what stronger control path is
 actually visible from here?" rather than "which identity relationships exist in the tenant?"
@@ -16,13 +16,13 @@ actually visible from here?" rather than "which identity relationships exist in 
 ## Run It
 
 ```bash
-azurefox chains escalation-path --output table
+ho-azure chains escalation-path --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox chains escalation-path --output json
+ho-azure chains escalation-path --output json
 ```
 
 ## Example Table Output
@@ -32,8 +32,8 @@ relationship lists:
 
 | priority | urgency | starting foothold | path type | stronger outcome | confidence boundary | next review | why care |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `high` | `pivot-now` | `azurefox-lab-sp (current foothold)` | `current foothold direct control` | Current foothold already holds high-impact RBAC on visible scope. | AzureFox can already see the proven current-identity control path and the stronger Azure consequence. It still does not choose the exact abuse route for you from this row alone. | Check Privesc and Permissions for the exact assignment boundary, then confirm the strongest direct abuse path in RBAC. | This is not a speculative lead. The current foothold already sits on meaningful Azure control. |
-| `medium` | `review-soon` | `automation-runner (current foothold)` | `trust expansion` | `build-sp` holds Owner on `rg-prod-apps`. | Current foothold can change the authentication material Azure accepts for the stronger identity, and AzureFox can confirm that stronger identity already holds high-impact RBAC. AzureFox does not prove successful conversion into usable downstream identity access from this row alone. | Check Role-Trusts for the exact transform, then confirm the stronger principal in Permissions. | This row names a real control transform from the current foothold into a stronger identity path, not just a nearby trust relationship. |
+| `high` | `pivot-now` | `ho-azure-lab-sp (current foothold)` | `current foothold direct control` | Current foothold already holds high-impact RBAC on visible scope. | HarrierOps Azure can already see the proven current-identity control path and the stronger Azure consequence. It still does not choose the exact abuse route for you from this row alone. | Check Privesc and Permissions for the exact assignment boundary, then confirm the strongest direct abuse path in RBAC. | This is not a speculative lead. The current foothold already sits on meaningful Azure control. |
+| `medium` | `review-soon` | `automation-runner (current foothold)` | `trust expansion` | `build-sp` holds Owner on `rg-prod-apps`. | Current foothold can change the authentication material Azure accepts for the stronger identity, and HarrierOps Azure can confirm that stronger identity already holds high-impact RBAC. HarrierOps Azure does not prove successful conversion into usable downstream identity access from this row alone. | Check Role-Trusts for the exact transform, then confirm the stronger principal in Permissions. | This row names a real control transform from the current foothold into a stronger identity path, not just a nearby trust relationship. |
 
 ## When To Use It
 
@@ -105,7 +105,7 @@ The quick rule from the chaining notes is simple: no transform, no chain row.
 
 The first live chaining set is supposed to shorten the most practical operator questions.
 
-`escalation-path` earns its place because AzureFox already has strong source material in
+`escalation-path` earns its place because HarrierOps Azure already has strong source material in
 `privesc`, `permissions`, and `role-trusts`, but those commands are still easier to read one at a
 time than as one defended escalation story. This family exists to do that stitching without hiding
 the proof boundary.

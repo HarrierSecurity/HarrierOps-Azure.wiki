@@ -16,13 +16,13 @@ token, or workload-detail follow-up.
 ## Run It
 
 ```bash
-azurefox container-apps --output table
+ho-azure container-apps --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox container-apps --output json
+ho-azure container-apps --output json
 ```
 
 ## Example Table Output

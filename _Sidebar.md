@@ -109,7 +109,7 @@
 <summary>Investigations</summary>
 
 - [Axios - Post Exposure Azure Triage](Axios-Post-Exposure-Azure-Triage)
-- [From EvilTokens to AzureFox: Why Token Theft Can Become Azure Control](From-EvilTokens-to-AzureFox-Why-Token-Theft-Can-Become-Azure-Control)
+- [From EvilTokens to HarrierOps Azure: Why Token Theft Can Become Azure Control](From-EvilTokens-to-HarrierOps-Azure-Why-Token-Theft-Can-Become-Azure-Control)
 - FAQ / Known Limits (coming soon)
 
 </details>

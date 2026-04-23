@@ -16,13 +16,13 @@ workload joins, endpoint detail, or token-path follow-up.
 ## Run It
 
 ```bash
-azurefox container-instances --output table
+ho-azure container-instances --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox container-instances --output json
+ho-azure container-instances --output json
 ```
 
 ## Example Table Output

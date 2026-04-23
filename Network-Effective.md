@@ -15,13 +15,13 @@ inbound rules in isolation.
 ## Run It
 
 ```bash
-azurefox network-effective --output table
+ho-azure network-effective --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox network-effective --output json
+ho-azure network-effective --output json
 ```
 
 ## Example Table Output
@@ -49,7 +49,7 @@ Single network clues are easy to over-read.
 
 A scary-looking rule may matter less once the broader network picture is considered, and a quiet
 asset may matter more once several visible layers line up. `network-effective` is useful because it
-helps you reason about that combined picture without pretending AzureFox has certainty it does not
+helps you reason about that combined picture without pretending HarrierOps Azure has certainty it does not
 have.
 
 ## What Should Stand Out First

@@ -14,13 +14,13 @@ detail.
 ## Run It
 
 ```bash
-azurefox vms --output table
+ho-azure vms --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox vms --output json
+ho-azure vms --output json
 ```
 
 ## Example Table Output

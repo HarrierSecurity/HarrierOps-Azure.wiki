@@ -1,6 +1,6 @@
 # `principals`
 
-`principals` is the identity inventory command for AzureFox.
+`principals` is the identity inventory command for HarrierOps Azure.
 
 Use it when you need to understand which users, groups, service principals, and managed identities
 are visible in the current tenant context before you decide which identity path deserves deeper
@@ -15,20 +15,20 @@ review.
 ## Run It
 
 ```bash
-azurefox principals --output table
+ho-azure principals --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox principals --output json
+ho-azure principals --output json
 ```
 
 ## Example Table Output
 
 | principal | type | roles | assignments | identity context | current |
 | --- | --- | --- | --- | --- | --- |
-| `azurefox-lab-sp` | `ServicePrincipal` | `Owner` | `1` | `identities=ua-app; attached=1` | `yes` |
+| `ho-azure-lab-sp` | `ServicePrincipal` | `Owner` | `1` | `identities=ua-app; attached=1` | `yes` |
 | `operator@lab.local` | `User` | `Reader` | `1` | `-` | `no` |
 
 ## When To Use It

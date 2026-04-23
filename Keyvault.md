@@ -1,6 +1,6 @@
 # `keyvault`
 
-`keyvault` is the vault-boundary triage command for AzureFox.
+`keyvault` is the vault-boundary triage command for HarrierOps Azure.
 
 Use it when you need to know which Key Vault deserves review first based on exposure, recovery
 posture, and access-model clues instead of treating every vault as equally important.
@@ -14,13 +14,13 @@ posture, and access-model clues instead of treating every vault as equally impor
 ## Run It
 
 ```bash
-azurefox keyvault --output table
+ho-azure keyvault --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox keyvault --output json
+ho-azure keyvault --output json
 ```
 
 ## Example Table Output

@@ -1,6 +1,6 @@
 # `storage`
 
-`storage` is the storage-account-first exposure and access triage command for AzureFox.
+`storage` is the storage-account-first exposure and access triage command for HarrierOps Azure.
 
 Use it when you need to know which storage accounts look easiest to reach, weakest to defend, or
 most likely to hold accessible data first.
@@ -14,13 +14,13 @@ most likely to hold accessible data first.
 ## Run It
 
 ```bash
-azurefox storage --output table
+ho-azure storage --output table
 ```
 
 For a saved structured artifact:
 
 ```bash
-azurefox storage --output json
+ho-azure storage --output json
 ```
 
 ## Example Table Output

@@ -14,13 +14,13 @@ Use it when you want to reason in workload units instead of isolated Azure servi
 ## Run It
 
 ```bash
-azurefox workloads --output table
+ho-azure workloads --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox workloads --output json
+ho-azure workloads --output json
 ```
 
 ## Example Table Output

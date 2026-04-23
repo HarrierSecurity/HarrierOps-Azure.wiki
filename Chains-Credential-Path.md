@@ -1,6 +1,6 @@
 # `chains credential-path`
 
-`chains credential-path` is the first shipped chain family in AzureFox.
+`chains credential-path` is the first shipped chain family in HarrierOps Azure.
 
 Use it when a workload, configuration surface, artifact, or nearby service exposes a usable or
 near-usable credential clue and you want the shortest honest path to the likely downstream target.
@@ -15,13 +15,13 @@ near-usable credential clue and you want the shortest honest path to the likely 
 ## Run It
 
 ```bash
-azurefox chains credential-path --output table
+ho-azure chains credential-path --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox chains credential-path --output json
+ho-azure chains credential-path --output json
 ```
 
 ## Example Table Output
@@ -29,13 +29,13 @@ azurefox chains credential-path --output json
 | priority | urgency | asset | setting | target | target resolution | visible targets | next review | confidence boundary |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `high` | `review-soon` | `func-orders` | `PAYMENT_API_KEY` | `keyvault` | `named match` | `kvlabopen01` | Check vault access path and referenced secret use. | Your current identity can read this secret. |
-| `medium` | `review-soon` | `app-public-api` | `DB_PASSWORD` | `database` | `narrowed candidates` | `sql-public-legacy` | Current env-vars and token surfaces do not name the exact database target. | AzureFox narrowed this to `1` visible database candidate, but the loaded evidence does not name the exact target, so this setting is not confirmed to reach it. |
-| `low` | `bookmark` | `func-orders` | `AzureWebJobsStorage` | `storage` | `narrowed candidates` | `stlabpub01`, `stlabpriv01` | Current env-vars and token surfaces do not name the exact storage target. | AzureFox narrowed this to `2` visible storage candidates, but the loaded evidence does not name the exact target, so this setting is not confirmed to reach it. |
+| `medium` | `review-soon` | `app-public-api` | `DB_PASSWORD` | `database` | `narrowed candidates` | `sql-public-legacy` | Current env-vars and token surfaces do not name the exact database target. | HarrierOps Azure narrowed this to `1` visible database candidate, but the loaded evidence does not name the exact target, so this setting is not confirmed to reach it. |
+| `low` | `bookmark` | `func-orders` | `AzureWebJobsStorage` | `storage` | `narrowed candidates` | `stlabpub01`, `stlabpriv01` | Current env-vars and token surfaces do not name the exact storage target. | HarrierOps Azure narrowed this to `2` visible storage candidates, but the loaded evidence does not name the exact target, so this setting is not confirmed to reach it. |
 
 ## When To Use It
 
 - when app settings, tokens, or other configuration clues suggest a usable credential path
-- when you want AzureFox to narrow the likely downstream target instead of reading several flat
+- when you want HarrierOps Azure to narrow the likely downstream target instead of reading several flat
   commands separately
 - when the next question is "what service should I inspect now?" rather than "what secret clue
   exists?"
@@ -49,14 +49,14 @@ azurefox chains credential-path --output json
 - the source workload or config surface where the clue was found
 - the likely target service family or named target
 - the `next review` guidance that tells you what command should validate the path
-- the `confidence boundary`, because the family should say whether AzureFox proved a readable
+- the `confidence boundary`, because the family should say whether HarrierOps Azure proved a readable
   secret, only narrowed visible candidates, or still cannot name the exact downstream target
 - the top rows first, because they should already look like the clearest, highest-consequence
   credential paths
 
 ## Why It Matters
 
-AzureFox is an attack-path-oriented tool, and credential issues are some of the fastest ways one
+HarrierOps Azure is an attack-path-oriented tool, and credential issues are some of the fastest ways one
 foothold can become broader Azure access.
 
 The hard part is usually not spotting the clue. The hard part is deciding which downstream service
@@ -67,7 +67,7 @@ or reintroduction risk.
 path from a visible credential clue to the next likely service boundary without pretending the path
 is fully confirmed when current scope cannot prove that yet.
 
-That is the real value of chaining here. AzureFox is no longer leaving the operator with a
+That is the real value of chaining here. HarrierOps Azure is no longer leaving the operator with a
 credential clue in one export and a separate service inventory somewhere else. It joins the
 evidence into one easier-to-read tabular row, attempts to locate the downstream resource, and puts
 the issue plus its current confidence boundary at the front of the review queue.
@@ -100,8 +100,8 @@ the surrounding rows.
 
 The current `target_resolution` field is meant to stay short and operator-first:
 
-- `named match`: AzureFox can match the clue to one visible target
-- `narrowed candidates`: AzureFox cannot name the exact target, but it can reduce the review set
+- `named match`: HarrierOps Azure can match the clue to one visible target
+- `narrowed candidates`: HarrierOps Azure cannot name the exact target, but it can reduce the review set
 - `tenant-wide candidates`: the likely target family is visible, but still broad
 - `visibility blocked`: the clue is visible, but current scope is not enough to name a target
 - `service hint only`: the service family is implied, but no target inventory is visible
@@ -117,9 +117,9 @@ credential paths for you before you start drilling into each row.
 ## Why This Family Comes First
 
 The command-chaining notes treat `credential-path` as the first live family because it maps cleanly
-to real cloud attack-path problems and already matches AzureFox's strongest evidence surfaces.
+to real cloud attack-path problems and already matches HarrierOps Azure's strongest evidence surfaces.
 
-It is also a strong fit for the product because AzureFox already does the hard upstream work:
+It is also a strong fit for the product because HarrierOps Azure already does the hard upstream work:
 
 - finding credential-bearing clues in configuration and workload context
 - narrowing the likely downstream Azure service boundary

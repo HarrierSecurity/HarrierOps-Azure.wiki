@@ -1,6 +1,6 @@
 # Understanding Output
 
-AzureFox writes table, JSON, CSV, and loot artifacts from the same underlying model output.
+HarrierOps Azure writes table, JSON, CSV, and loot artifacts from the same underlying model output.
 That means the formats are different views of the same collected result, not separate collectors.
 
 ## Output Modes
@@ -12,7 +12,7 @@ That means the formats are different views of the same collected result, not sep
 Example:
 
 ```bash
-azurefox --outdir ./azurefox-demo whoami --output json
+ho-azure --outdir ./ho-azure-demo whoami --output json
 ```
 
 ## Artifact Layout
@@ -36,7 +36,7 @@ It is not a separate evidence source.
 
 ## Loot Selection Contract
 
-AzureFox uses semantic-high-band loot selection only for commands that ship a defended row-level
+HarrierOps Azure uses semantic-high-band loot selection only for commands that ship a defended row-level
 `priority` contract.
 
 Today that includes:
@@ -45,10 +45,10 @@ Today that includes:
 - `privesc`
 - `tokens-credentials`
 - `cross-tenant`
-- `azurefox chains credential-path`
-- `azurefox chains deployment-path`
-- `azurefox chains compute-control`
-- `azurefox chains escalation-path`
+- `ho-azure chains credential-path`
+- `ho-azure chains deployment-path`
+- `ho-azure chains compute-control`
+- `ho-azure chains escalation-path`
 
 For those commands, semantic-high-band loot means keeping `priority=high` rows when present.
 
@@ -61,9 +61,9 @@ semantic `priority` contract.
 
 Important examples:
 
-- `azurefox chains deployment-path --output json` may use semantic-high-band loot because its
+- `ho-azure chains deployment-path --output json` may use semantic-high-band loot because its
   family rows ship defended `priority`.
-- `azurefox chains` by itself does not. The base overview is a family index surface and still uses
+- `ho-azure chains` by itself does not. The base overview is a family index surface and still uses
   ranked-cutoff loot behavior.
 - `network-effective` and `snapshots-disks` remain ranked-cutoff surfaces even if the rendered
   table shows priority-like wording or context.

@@ -1,6 +1,6 @@
 # `inventory`
 
-`inventory` is the fastest orientation command in AzureFox.
+`inventory` is the fastest orientation command in HarrierOps Azure.
 
 Use it when you need to understand what kind of Azure environment you landed in before you decide
 which service family deserves attention first.
@@ -14,13 +14,13 @@ which service family deserves attention first.
 ## Run It
 
 ```bash
-azurefox inventory --output table
+ho-azure inventory --output table
 ```
 
 For a saved structured artifact:
 
 ```bash
-azurefox inventory --output json
+ho-azure inventory --output json
 ```
 
 ## Example Table Output
@@ -47,7 +47,7 @@ azurefox inventory --output json
 Good prioritization starts with knowing where the estate is actually dense.
 
 If the environment is heavy in storage, app platforms, networking, or identity-bearing services,
-that changes which AzureFox commands are likely to pay off first. `inventory` gives you that shape
+that changes which HarrierOps Azure commands are likely to pay off first. `inventory` gives you that shape
 up front so you do not waste time opening the wrong corner of the subscription first.
 
 ## What Should Stand Out First

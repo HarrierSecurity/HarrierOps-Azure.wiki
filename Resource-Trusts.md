@@ -15,13 +15,13 @@ permissive trust boundaries across the estate?"
 ## Run It
 
 ```bash
-azurefox resource-trusts --output table
+ho-azure resource-trusts --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox resource-trusts --output json
+ho-azure resource-trusts --output json
 ```
 
 ## Example Table Output

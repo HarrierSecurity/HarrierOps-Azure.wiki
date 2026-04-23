@@ -1,29 +1,24 @@
 # Getting Started
 
-This page is the fastest path from install to a believable first AzureFox run.
+This page is the fastest path from install to a believable first HarrierOps Azure run.
 
 ## 1. Install
 
-For most users, the normal install is:
+For most users, the normal install is a local source build:
 
 ```bash
-pip install azurefox
+go build -o ho-azure ./cmd/azurefox
 ```
 
-If you prefer an isolated environment:
+If you prefer to run directly from source without creating a local binary first:
 
 ```bash
-python -m venv .venv
-# macOS/Linux
-source .venv/bin/activate
-# Windows PowerShell
-# .venv\Scripts\Activate.ps1
-pip install azurefox
+go run ./cmd/azurefox help
 ```
 
 ## 2. Authenticate
 
-AzureFox checks credentials in this order:
+HarrierOps Azure checks credentials in this order:
 
 1. Azure CLI credential
 2. Environment/service principal credential
@@ -53,46 +48,47 @@ $env:AZURE_CLIENT_SECRET="<client-secret>"
 
 ## 3. Pick An Output Directory
 
-By default, AzureFox writes artifacts into your current directory.
+By default, HarrierOps Azure writes artifacts into your current directory.
 For ad hoc runs, it is usually cleaner to pass `--outdir` explicitly:
 
 ```bash
-azurefox --outdir ./azurefox-demo whoami --output table
+ho-azure --outdir ./ho-azure-demo whoami --output table
 ```
 
-Relative paths like `./azurefox-demo` are a simple cross-platform default. If you already have a
+Relative paths like `./ho-azure-demo` are a simple cross-platform default. If you already have a
 preferred temp or working directory, use that instead.
 
 ## 4. Run Your First Commands
 
-Check who AzureFox sees you as:
+Check who HarrierOps Azure sees you as:
 
 ```bash
-azurefox --outdir ./azurefox-demo whoami --output table
+ho-azure --outdir ./ho-azure-demo whoami --output table
 ```
 
 Take a broader inventory pass:
 
 ```bash
-azurefox --outdir ./azurefox-demo inventory --output table
+ho-azure --outdir ./ho-azure-demo inventory --output table
 ```
 
 Run a grouped identity-focused follow-up:
 
 ```bash
-azurefox --outdir ./azurefox-demo permissions --output table
-azurefox --outdir ./azurefox-demo privesc --output table
-azurefox --outdir ./azurefox-demo chains escalation-path --output table
+ho-azure --outdir ./ho-azure-demo permissions --output table
+ho-azure --outdir ./ho-azure-demo privesc --output table
+ho-azure --outdir ./ho-azure-demo chains escalation-path --output table
 ```
 
 ## 5. Ask For Help
 
-AzureFox supports generic and scoped help:
+HarrierOps Azure supports generic and scoped help:
 
 ```bash
-azurefox help
-azurefox help permissions
-azurefox whoami --help
+go run ./cmd/azurefox help
+ho-azure help
+ho-azure help permissions
+ho-azure whoami --help
 ```
 
 ## Where To Go Next

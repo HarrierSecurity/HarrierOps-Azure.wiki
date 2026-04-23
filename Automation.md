@@ -16,13 +16,13 @@ cross-boundary control in the environment.
 ## Run It
 
 ```bash
-azurefox automation --output table
+ho-azure automation --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox automation --output json
+ho-azure automation --output json
 ```
 
 ## Example Table Output

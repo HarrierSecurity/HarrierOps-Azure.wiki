@@ -16,13 +16,13 @@ Kubernetes-internal detail.
 ## Run It
 
 ```bash
-azurefox aks --output table
+ho-azure aks --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox aks --output json
+ho-azure aks --output json
 ```
 
 ## Example Table Output

@@ -14,22 +14,22 @@ subscription or resource groups you are reviewing.
 ## Run It
 
 ```bash
-azurefox lighthouse --output table
+ho-azure lighthouse --output table
 ```
 
 For saved structured review:
 
 ```bash
-azurefox lighthouse --output json
+ho-azure lighthouse --output json
 ```
 
 ## Example Table Output
 
 | scope | managing tenant | managed tenant | access | state |
 | --- | --- | --- | --- | --- |
-| `subscription::...2222` | `Contoso Corp.` | `AzureFox Lab Tenant` | `strongest=Owner; auth=2; eligible=1` | `assignment=Succeeded` |
-| `resource-group::rg-platform` | `Fabrikam Ops` | `AzureFox Lab Tenant` | `strongest=Contributor; auth=1` | `assignment=Succeeded` |
-| `resource-group::rg-logging` | `Northwind MSP` | `AzureFox Lab Tenant` | `strongest=Reader; auth=1` | `assignment=Succeeded` |
+| `subscription::...2222` | `Contoso Corp.` | `HarrierOps Azure Lab Tenant` | `strongest=Owner; auth=2; eligible=1` | `assignment=Succeeded` |
+| `resource-group::rg-platform` | `Fabrikam Ops` | `HarrierOps Azure Lab Tenant` | `strongest=Contributor; auth=1` | `assignment=Succeeded` |
+| `resource-group::rg-logging` | `Northwind MSP` | `HarrierOps Azure Lab Tenant` | `strongest=Reader; auth=1` | `assignment=Succeeded` |
 
 ## When To Use It
 

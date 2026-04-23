@@ -15,13 +15,13 @@ exposes weaker edge controls.
 ## Run It
 
 ```bash
-azurefox application-gateway --output table
+ho-azure application-gateway --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox application-gateway --output json
+ho-azure application-gateway --output json
 ```
 
 ## Example Table Output

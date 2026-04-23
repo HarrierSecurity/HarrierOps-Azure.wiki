@@ -3,7 +3,7 @@
 If you do not already have a safe Azure environment for demos or testing, use the companion proof
 lab:
 
-- [AzureFox OpenTofu Proof Lab](https://github.com/TacoRocket/terraform-labs-for-azurefox)
+- [HarrierOps Azure OpenTofu Proof Lab](https://github.com/TacoRocket/HO-Azure-Lab)
 
 Use a disposable subscription you control.
 The lab is intentionally insecure and is meant for practice, validation, and walkthroughs.
@@ -27,34 +27,34 @@ az account set --subscription <lab-subscription-id>
 Confirm identity and visible subscription context:
 
 ```bash
-azurefox --outdir ./azurefox-lab whoami --output table
+ho-azure --outdir ./ho-azure-lab whoami --output table
 ```
 
 Run an initial census:
 
 ```bash
-azurefox --outdir ./azurefox-lab inventory --output table
+ho-azure --outdir ./ho-azure-lab inventory --output table
 ```
 
 Run the chain overview once the basics look right:
 
 ```bash
-azurefox --outdir ./azurefox-lab chains --output table
+ho-azure --outdir ./ho-azure-lab chains --output table
 ```
 
 If you want a narrower path-oriented pass first:
 
 ```bash
-azurefox --outdir ./azurefox-lab chains credential-path --output table
+ho-azure --outdir ./ho-azure-lab chains credential-path --output table
 ```
 
 ## Why The Lab Helps
 
 - It gives you a known environment to validate command behavior.
 - It makes screenshots and walkthroughs easier to reproduce.
-- It reduces the temptation to learn AzureFox for the first time in a production tenant.
+- It reduces the temptation to learn HarrierOps Azure for the first time in a production tenant.
 
 ## Practical Tip
 
-Use a dedicated `--outdir` like `./azurefox-lab` so the resulting artifacts stay grouped
+Use a dedicated `--outdir` like `./ho-azure-lab` so the resulting artifacts stay grouped
 together while you compare runs.

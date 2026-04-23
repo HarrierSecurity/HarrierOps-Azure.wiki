@@ -16,13 +16,13 @@ live VM itself.
 ## Run It
 
 ```bash
-azurefox snapshots-disks --output table
+ho-azure snapshots-disks --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox snapshots-disks --output json
+ho-azure snapshots-disks --output json
 ```
 
 ## Example Table Output
