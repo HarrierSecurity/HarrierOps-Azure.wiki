@@ -37,10 +37,10 @@ Current command-guide coverage in the wiki:
   [Container-Apps](Container-Apps), [Container-Instances](Container-Instances), [AKS](AKS),
   [VMs](VMs), [VMSS](VMSS), [Snapshots-Disks](Snapshots-Disks), `webjobs`
 - Workflow: `azure-ml`, `event-grid`, `logic-apps`
-- Chains: [Chains](Chains), [chains credential-path](Chains-Credential-Path),
+- [Chains](Chains): [chains credential-path](Chains-Credential-Path),
   [chains deployment-path](Chains-Deployment-Path), [chains escalation-path](Chains-Escalation-Path),
   [chains compute-control](Chains-Compute-Control)
-- Persistence: `persistence`, `persistence automation`, `persistence app-service`,
+- `Persistence`: `persistence automation`, `persistence app-service`,
   `persistence azure-ml`, `persistence functions`, `persistence logic-apps`,
   `persistence webjobs`
 
