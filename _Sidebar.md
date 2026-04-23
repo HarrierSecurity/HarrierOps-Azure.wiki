@@ -1,4 +1,4 @@
-# AzureFox Wiki
+# HarrierOps Azure Wiki
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
