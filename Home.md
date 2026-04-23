@@ -20,6 +20,8 @@ decisions.
 
 Current command-guide coverage in the wiki:
 
+<!-- Placeholder entries below indicate shipped command surfaces that do not have dedicated wiki guides yet. -->
+
 - Core: [Inventory](Inventory)
 - Identity: [Whoami](Whoami), [Principals](Principals), [Permissions](Permissions), [RBAC](RBAC),
   [Privesc](Privesc), [Role-Trusts](Role-Trusts), [Cross-Tenant](Cross-Tenant),
@@ -33,17 +35,14 @@ Current command-guide coverage in the wiki:
   [Network-Effective](Network-Effective), [Network-Ports](Network-Ports), [Nics](Nics)
 - Compute: [Workloads](Workloads), [App-Services](App-Services), [Functions](Functions),
   [Container-Apps](Container-Apps), [Container-Instances](Container-Instances), [AKS](AKS),
-  [VMs](VMs), [VMSS](VMSS), [Snapshots-Disks](Snapshots-Disks), `webjobs` (placeholder guide
-  coming soon)
-- Workflow: `azure-ml` (placeholder guide coming soon), `event-grid` (placeholder guide coming
-  soon), `logic-apps` (placeholder guide coming soon)
-- Orchestration: [Chains](Chains), [chains credential-path](Chains-Credential-Path),
+  [VMs](VMs), [VMSS](VMSS), [Snapshots-Disks](Snapshots-Disks), `webjobs`
+- Workflow: `azure-ml`, `event-grid`, `logic-apps`
+- Chains: [Chains](Chains), [chains credential-path](Chains-Credential-Path),
   [chains deployment-path](Chains-Deployment-Path), [chains escalation-path](Chains-Escalation-Path),
-  [chains compute-control](Chains-Compute-Control), `persistence` (placeholder overview coming
-  soon), `persistence automation` (placeholder guide coming soon), `persistence app-service`
-  (placeholder guide coming soon), `persistence azure-ml` (placeholder guide coming soon),
-  `persistence functions` (placeholder guide coming soon), `persistence logic-apps` (placeholder
-  guide coming soon), `persistence webjobs` (placeholder guide coming soon)
+  [chains compute-control](Chains-Compute-Control)
+- Persistence: `persistence`, `persistence automation`, `persistence app-service`,
+  `persistence azure-ml`, `persistence functions`, `persistence logic-apps`,
+  `persistence webjobs`
 
 If you are new to HarrierOps Azure, start with [Command Guides](Command-Guides), then follow the
 reading order from `inventory` into identity, config, secrets, storage, resource, network,
