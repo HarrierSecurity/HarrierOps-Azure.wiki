@@ -5,6 +5,8 @@ HarrierOps Azure is intended to be operator-usable on macOS, Linux, and Windows.
 The CLI itself is mostly platform-neutral. The differences you are most likely to notice are shell
 syntax and path style, not HarrierOps Azure command behavior.
 
+For release container auth behavior, see [Container Considerations](Container-Considerations).
+
 ## What Should Feel The Same
 
 - `ho-azure <command>`

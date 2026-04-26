@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Platform Notes](Platform-Notes)
+  - [Container Considerations](Container-Considerations)
 - [Running Against The Proof Lab](Running-Against-The-Proof-Lab)
 - [Understanding Output](Understanding-Output)
 - [Command Guides](Command-Guides)
@@ -118,6 +119,7 @@
 <summary>Reference</summary>
 
 - [Platform Notes](Platform-Notes)
+  - [Container Considerations](Container-Considerations)
 - [Understanding Output](Understanding-Output)
 - [Running Against The Proof Lab](Running-Against-The-Proof-Lab)
 
