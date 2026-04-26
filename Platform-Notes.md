@@ -45,11 +45,19 @@ That is intentional:
 
 If you already have a preferred scratch directory, use that instead.
 
-## What Is More Maintainer-Oriented
+## Azure Environment Exceptions
 
-Some repo docs still show Unix-style shell examples for release or packaging work.
-That does not mean HarrierOps Azure is meant to be Unix-only. It only means the maintainer workflow docs
-currently reflect the environment they were authored in.
+HarrierOps Azure currently targets public Azure.
+
+The tool does not currently claim support for Azure Government, Azure China, or other sovereign
+Azure clouds.
+
+Those environments use different authority hosts, service endpoints, policy expectations, and
+validation requirements. Supporting them would be a deliberate platform-support decision, not a
+small docs-only switch.
+
+For now, assume examples, auth behavior, and command validation are written for public Azure unless
+a future release says otherwise.
 
 ## Practical Recommendation
 
