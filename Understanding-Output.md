@@ -34,6 +34,33 @@ All commands write under `<outdir>/`:
 It tells you which commands ran and where their artifacts were written.
 It is not a separate evidence source.
 
+## JSON Header Fields
+
+JSON artifacts include a top-level `metadata` object. Treat that object as tool and runtime
+provenance: command token, generation time, schema version, tenant/subscription scope, auth source,
+artifact validation context, and reused session artifacts when present. Operators can use this
+information for audit, but it is primarily there so the tool and automation can validate what
+produced the artifact.
+
+Grouped command outputs also include operator-facing header fields:
+
+- `grouped_command_name` names the grouped command family, such as `chains`, `persistence`, or
+  `exfil`.
+- `family` or `surface` names the selected grouped view, such as `deployment-path` or
+  `logic-apps`.
+- `input_mode` summarizes where the backing evidence came from: `live`, `artifact-backed`, or
+  `mixed`.
+- `backing_commands` lists the helper commands used to build the grouped output.
+- `operator_receipt`, when present, is the operator-facing command receipt: grouped command,
+  surface/family, input mode, command state, summary, and backing commands. Use it when you want
+  the quick answer to "what command view did I run, and did this reuse saved helper artifacts?"
+
+For grouped outputs that include `operator_receipt`, read `operator_receipt.command` as the
+operator-facing command identity. Read `metadata.command` as the stable artifact-producing command
+token used by the tool and artifact system.
+When `operator_receipt.input_mode` is `artifact-backed` or `mixed`, the exact reused artifact paths
+remain in `metadata.session_artifacts`.
+
 ## Loot Selection Contract
 
 HarrierOps Azure uses semantic-high-band loot selection only for commands that ship a defended row-level
